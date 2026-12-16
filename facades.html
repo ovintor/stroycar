@@ -1,60 +1,99 @@
-<main id="main">
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вентилируемые фасады — Стройкар.рф</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Стройкар.рф">
+        <span class="logo-text">Стройкар<span>.рф</span></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О компании</a></li>
+          <li><a href="index.html#services">Услуги</a></li>
+          <li><a href="modular.html">Модульные решения</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header-contacts">
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+      </div>
+    </div>
+  </header>
+
   <section class="page-hero">
     <div class="container">
-      <nav aria-label="Хлебные крошки">
-        <ol class="breadcrumbs">
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="index.html#services">Услуги</a></li>
-          <li aria-current="page">Вентилируемые фасады</li>
-        </ol>
-      </nav>
-      <span class="eyebrow">НАПРАВЛЕНИЕ РАБОТ</span>
+      <div class="breadcrumbs"><a href="index.html">Главная</a> / Услуги / Вентилируемые фасады</div>
       <h1>Вентилируемые фасады</h1>
-      <p class="page-lead">Устройство навесных фасадных систем с облицовкой керамогранитом, металлом и другими материалами.</p>
+      <p>Устройство навесных фасадных систем с облицовкой керамогранитом, металлом и др.</p>
     </div>
   </section>
 
-  <section class="detail-section">
-    <div class="container detail-grid">
-      <div class="detail-main">
-        <span class="eyebrow">01 / ПОДХОД</span>
-        <h2>Конструкция вентилируемого фасада</h2>
-        <p>Система включает несущую подсистему, при необходимости утеплитель и облицовку. Воздушный зазор обеспечивает вентиляцию и отвод влаги при корректном проектировании и монтаже.</p>
-        <ul class="feature-list">
-          <li><span class="list-mark" aria-hidden="true">+</span><span>Защита: облицовка защищает наружные конструкции от атмосферных воздействий.</span></li>
-          <li><span class="list-mark" aria-hidden="true">+</span><span>Вариативность: керамогранит, металлические и фиброцементные панели.</span></li>
-          <li><span class="list-mark" aria-hidden="true">+</span><span>Ремонтопригодность: отдельные элементы можно заменить.</span></li>
-          <li><span class="list-mark" aria-hidden="true">+</span><span>Энергоэффективность: утепление в составе системы помогает снизить теплопотери.</span></li>
-        </ul>
-      </div>
-      <aside class="detail-aside">
-        <span class="aside-number" aria-hidden="true">СК</span>
-        <span class="eyebrow">СТРОЙКАР.РФ</span>
-        <p>Продуманное решение начинается с точного понимания задачи.</p>
-        <a class="text-link" href="contacts.html">Связаться с нами <span aria-hidden="true">↗</span></a>
-      </aside>
+  <section class="content-block">
+    <div class="container content-text">
+      <h2>Что такое вентилируемый фасад?</h2>
+      <p>Это система, состоящая из подоблицовочной конструкции (подсистемы) и облицовочных материалов. Между утеплителем и облицовкой остается воздушный зазор, который обеспечивает естественную вентиляцию, отвод влаги и защиту стен от промерзания.</p>
+      <ul>
+        <li><strong>Долговечность:</strong> Защита стен от атмосферных осадков и УФ-лучей.</li>
+        <li><strong>Эстетика:</strong> Широкий выбор материалов облицовки (керамогранит, алюминиевые панели, фиброцемент).</li>
+        <li><strong>Ремонтопригодность:</strong> Возможность замены отдельного элемента без демонтажа всей системы.</li>
+        <li><strong>Энергоэффективность:</strong> В сочетании с утеплителем значительно снижает теплопотери.</li>
+      </ul>
+      <h2>Монтаж</h2>
+      <p>Мы производим монтаж подсистемы из оцинкованной стали или алюминия с антикоррозийным покрытием, укладку минераловатного утеплителя и ветрогидрозащитной мембраны, а затем крепление облицовочных панелей.</p>
     </div>
   </section>
 
-  <section class="secondary-section">
-    <div class="container secondary-inner">
-      <span class="eyebrow">02 / РЕАЛИЗАЦИЯ</span>
-      <div>
-        <h2>Монтаж</h2>
-        <p>Выполняем монтаж подсистемы, укладку утеплителя и мембран при необходимости, а также крепление облицовочных панелей в соответствии с проектом и требованиями выбранной системы.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact-band" id="request">
-    <div class="container contact-band-inner">
-      <div class="contact-copy">
-        <span class="eyebrow">СЛЕДУЮЩИЙ ШАГ</span>
+  <section class="cta-section" id="cta">
+    <div class="container cta-inner">
+      <div class="cta-text">
         <h2>Заказать монтаж фасада</h2>
-        <p>Оставьте заявку — обсудим архитектуру объекта, материалы и объем работ.</p>
-        <a class="text-link" href="tel:+74951234567">Позвонить: +7 (495) 123-45-67 <span aria-hidden="true">↗</span></a>
+        <p>Оставьте заявку, и мы рассчитаем стоимость работ и материалов.</p>
       </div>
-      <!-- форма идентична capital.html -->
+      <div class="form-box">
+        <h3>Оставить заявку</h3>
+        <form action="#" method="POST">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Ваш телефон" required>
+          <button type="submit" class="btn btn-primary">Отправить</button>
+        </form>
+      </div>
     </div>
   </section>
-</main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Стройкар.рф</h4>
+        <p>Капитальное строительство и отделка.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p><a href="mailto:info@stroykar.ru">info@stroykar.ru</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Услуги</h4>
+        <a href="capital.html">Капитальное строительство</a>
+        <a href="plaster.html">Машинная штукатурка</a>
+        <a href="ppu.html">Утепление ППУ</a>
+        <a href="facades.html">Вентилируемые фасады</a>
+        <a href="roofing.html">Кровельные работы</a>
+        <a href="modular.html">Модульные дома и НТО</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Стройкар.рф. Все права защищены. | <a href="privacy.html" style="color:#888;">Политика конфиденциальности</a>
+    </div>
+  </footer>
+</body>
+</html>
